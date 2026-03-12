@@ -1,0 +1,634 @@
+/* ======================
+   Banner Principal
+====================== */
+
+#diplomados-banner {
+    padding: 50px;
+    background-image: url(../img/study.jpg);
+    min-height: 300px;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+}
+
+#diplomados-banner::before {
+    content: '';
+    background: rgba(31, 103, 166, 0.75);
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+}
+
+#diplomados-banner h3 {
+    font-family: "Quicksand", sans-serif;
+    font-weight: 700;
+    font-size: 40px;
+    color: white;
+    margin-bottom: 10px;
+    position: relative;
+    margin-top: 90px;
+}
+
+#diplomados-banner h2 {
+    font-family: "Nunito", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+    position: relative;
+    color: white;
+}
+
+/* ======================
+   Sección de Oferta
+====================== */
+
+#oferta p {
+    font-family: "Nunito", sans-serif;
+    font-weight: 600;
+    color: rgb(86, 87, 87);
+    font-size: 30px;
+    text-align: center;
+    margin-top: 20px;
+    position: relative;
+}
+
+/* ======================
+   Grid de Diplomados
+====================== */
+
+#diplomados-pag {
+    padding: 5% 5%;
+    text-align: center;
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    max-width: 1400px;
+    box-sizing: border-box;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+#diplomados-pag h3 {
+    font-size: 32px;
+    color: #1F67A6;
+    margin-bottom: 30px;
+}
+
+#diplomados-pag p {
+    text-align: center;
+}
+
+/* ======================
+   Tarjetas Diplomados
+====================== */
+
+.diplomados-ser {
+    box-shadow: 5px 7px 15px 2px rgb(82 90 101 / 12%);
+    background: #1f67a6c8;
+    color: white;
+    max-width: 400px;
+    width: 100%;
+    height: 500px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 20px;
+    padding: 15px;
+    transition: all 0.5s;
+    border-radius: 12px;
+    text-align: center;
+    box-sizing: border-box;
+    position: relative;
+    justify-self: center;
+}
+
+.diplomados-ser figure {
+    width: 100%;
+    height: 300px;
+    margin: 0 auto;
+    overflow: hidden;
+    transition: all 0.5s;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 12px;
+}
+
+.diplomados-ser figure img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.diplomados-ser h4 {
+    font-family: "Nunito", sans-serif;
+    font-weight: 800;
+    font-size: 15px;
+}
+
+.diplomados-ser:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
+    background-color: #1F67A6;
+}
+
+.diplomados-ser h4,
+.diplomados-ser h4 a {
+    text-decoration: none !important;
+    color: inherit;
+}
+
+#diplomados-pag a {
+    text-decoration: none;
+    color: inherit;
+    display: block;
+}
+/* ======================
+   Info Diplomados
+====================== */
+
+.info-diplomados {
+    height: 150px;
+    background-color: #7ebfb340;
+    text-align: center;
+}
+
+.info-diplomados .info-columns {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    padding: 20px;
+    text-align: left;
+}
+
+.info-columns img {
+    width: 70px;
+    height: 70px;
+}
+
+.info-columns div {
+    margin: 5px;
+    height: 90px;
+}
+
+.info-columns p {
+    font-family: "Nunito", sans-serif;
+    font-weight: 400;
+    font-size: 15px;
+    margin-top: 10px;
+}
+
+.info-columns h2 {
+    font-family: "Quicksand", sans-serif;
+    font-weight: 700;
+    font-size: 20px;
+    text-decoration: underline;
+    color: #7ebfb3;
+}
+
+.col {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+}
+
+.imagen {
+    margin: 0;
+    width: 15%;
+}
+
+.texto {
+    margin: 0;
+    width: 80%;
+}
+
+/* ======================
+   Responsive: Tablets y Móviles
+====================== */
+
+@media (max-width: 1024px) {
+    #diplomados-pag {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .info-diplomados .info-columns {
+    font-size: 10px;
+    }
+
+    .info-diplomados{
+        height: auto;
+    }
+
+    .info-columns div {
+        height: auto;
+    }
+
+    .col {
+        align-items: center;
+    }
+
+    .imagen,
+    .texto {
+        width: 100%;
+    }
+}
+
+@media (max-width: 768px) {
+    #diplomados-pag {
+        grid-template-columns: 1fr;
+        padding: 8% 3%;
+    }
+
+    .info-diplomados .info-columns {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .info-columns div {
+        height: auto;
+    }
+
+    .col {
+        align-items: center;
+    }
+
+    .imagen,
+    .texto {
+        width: 100%;
+    }
+}
+
+
+
+/* Página de información de los diplomados _________________________________________________________*/
+
+
+  /* Sección principal */
+        #diplomados-pag1 {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        #diplomados-pag1 h3 {
+            font-family: "Quicksand", sans-serif;
+            font-size: 32px;
+            font-weight: 800;
+            color: #1F67A6;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        #diplomados-pag1 > p {
+            font-family: "Nunito", sans-serif;
+            font-weight: 600;
+            font-size: 18px;
+            color: #666;
+            margin-bottom: 40px;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        /* Contenedor del diplomado */
+        .diplomado-detalle {
+            max-width: 1000px;
+            margin: 0 auto;
+            background-color: #ffffff;
+            border-radius: 15px;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+            padding: 40px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .diplomado-detalle::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 5px;
+            background: linear-gradient(90deg, #1F67A6, #7EBFB3);
+        }
+
+        .diplomado-detalle figure {
+            margin: 0 auto 30px;
+            text-align: center;
+        }
+
+        .diplomado-detalle img {
+            max-width: 400px;
+            width: 100%;
+            height: auto;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .diplomado-detalle img:hover {
+            transform: scale(1.02);
+        }
+
+        /* Contenido del diplomado */
+        .contenido-diplomado {
+            flex: 1;
+            width: 100%;
+            max-width: 800px;
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            text-align: left;
+        }
+
+        .contenido-diplomado p {
+            font-family: "Nunito", sans-serif;
+            font-weight: 600;
+            margin-bottom: 15px;
+            font-size: 16px;
+            line-height: 1.8;
+            width: 100%;
+        }
+
+        .contenido-diplomado p strong {
+            font-family: "Nunito", sans-serif;
+            color: #1F67A6;
+            font-weight: 600;
+        }
+
+        .contenido-diplomado em {
+            font-family: "Nunito", sans-serif;
+            color: white;
+            font-style: italic;
+            font-weight: 500;
+        }
+
+        /* Información destacada */
+        .info-destacada {
+            margin: 30px 0;
+            width: 100%;
+        }
+
+        .info-row {
+            display: flex;
+            gap: 20px;
+            margin-bottom: 20px;
+        }
+
+        .info-row:last-child {
+            margin-bottom: 0;
+        }
+
+        .info-item {
+            background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+            padding: 20px;
+            border-radius: 10px;
+            border-left: 4px solid #7EBFB3;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            flex: 1;
+        }
+
+        .info-item:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .info-item strong {
+            font-family: "Nunito", sans-serif;
+            font-weight: 600;
+            display: block;
+            font-size: 14px;
+            color: #1F67A6;
+            margin-bottom: 5px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .info-item span {
+            font-family: "Nunito", sans-serif;
+            font-weight: 600;
+            font-size: 16px;
+            color: #333;
+        }
+
+        /* Precios destacados */
+        .precios-container {
+            background: linear-gradient(135deg, #1F67A6 0%, #7EBFB3 100%);
+            color: white;
+            padding: 25px;
+            border-radius: 15px;
+            margin: 20px 0;
+            width: 100%;
+        }
+
+        .precios-container strong {
+            font-family: "Nunito", sans-serif;
+            font-weight: 600;
+            color: white !important;
+            font-size: 18px;
+        }
+
+        .precio-destacado {
+            font-size: 24px;
+            font-weight: 700;
+            color: #FFD700;
+        }
+
+        .mediospago {
+            font-size: 15px;
+            font-weight: 700;
+            color: #FFD700;
+        }
+
+        /* Botón de inscripción */
+        .boton-inscripcion {
+            font-family: "Nunito", sans-serif;
+            display: inline-block;
+            padding: 15px 40px;
+            background: linear-gradient(135deg, #7EBFB3 0%, #1F67A6 100%);
+            color: white;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 16px;
+            transition: all 0.3s ease;
+            cursor: pointer;
+            margin: 30px auto 0;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(126, 191, 179, 0.3);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .boton-inscripcion:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(126, 191, 179, 0.4);
+            background: linear-gradient(135deg, #1F67A6 0%, #7EBFB3 100%);
+        }
+
+        /* WhatsApp icon */
+        .boton-inscripcion::before {
+            content: "📱";
+            margin-right: 10px;
+        }
+
+        .boton-info{
+            text-decoration: none;
+            font-family: "Nunito", sans-serif;
+            font-weight: 600;
+            font-size: 18px;
+            color: #666;
+            margin-bottom: 40px;
+            max-width: 600px;
+        }
+
+        /* Footer simulado */
+        .footer-placeholder {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 30px 20px;
+            margin-top: 60px;
+        }
+
+        .contenido-diplomado h2{
+        font-family: "Quicksand", sans-serif;
+        font-optical-sizing: auto;
+        font-weight: 700;
+        font-style: normal;
+        font-size: 30px;
+        margin-top: 20px;
+        color: #1F67A6;
+        text-align: center;
+        position:relative;
+        display:block;
+        }
+
+        .auspicios-grid {
+        width: 100%;
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 20px;
+        margin-top: 30px;
+        background-color: white;
+        justify-items: center;
+        align-items: center;
+        }
+        .grid-item {
+        margin-top: 20px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 0;
+        box-sizing:content-box;
+        vertical-align: middle;
+        }
+
+        .grid-item img {
+            max-width: 100%;
+            height: auto;
+            object-fit: contain;
+            border-radius: 8px;
+        }
+
+        #slev,
+        #setov,
+        #uab img{
+            width: 60%;
+            height: auto;
+            object-fit: contain;
+            border-radius: 8px;
+        }
+
+        #sochiepa img{
+            width: 100%;
+            height: auto;
+            object-fit: contain;
+            border-radius: 8px;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            #diplomados-pag1 {
+                padding: 20px 15px;
+            }
+
+            #diplomados-pag1 h3 {
+                font-size: 24px;
+            }
+
+            .diplomado-detalle {
+                margin: 0 15px;
+                padding: 30px 20px;
+            }
+
+            .diplomado-detalle img {
+                max-width: 100%;
+            }
+
+            .info-destacada {
+                margin: 20px 0;
+            }
+
+            .info-row {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            .boton-inscripcion {
+                width: 100%;
+                padding: 15px 20px;
+            }
+        }
+
+        @media (max-width: 600px) {
+            #diplomados-pag1 h3 {
+                font-size: 20px;
+            }
+
+            .diplomado-detalle {
+                padding: 20px 15px;
+            }
+
+            .contenido-diplomado p {
+                font-size: 14px;
+            }
+
+            .info-row {
+                flex-direction: column;
+                gap: 10px;
+            }
+        }
+
+        /* Animaciones */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .diplomado-detalle {
+            animation: fadeInUp 0.6s ease-out;
+        }
+
+        /* Efectos adicionales */
+        .highlight {
+            background: linear-gradient(120deg, #FFD700 0%, #FFA500 100%);
+            color: #333;
+            padding: 2px 8px;
+            border-radius: 5px;
+            font-weight: 600;
+        }

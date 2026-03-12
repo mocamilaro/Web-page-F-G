@@ -1,0 +1,151 @@
+.perfil{
+    padding: 50px; 
+    max-width: 600px; 
+    margin: auto;
+}
+
+.cont1{
+    text-align: center; 
+    margin-bottom: 20px;
+}
+
+.cont1 img{
+    max-width: 250px; 
+    height: auto;
+}
+
+.cont1 h2{
+    font-family: "Quicksand", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 900;
+    font-style: normal;
+    font-size: 40px;
+    text-align: center;
+    color: #1F67A6;
+}
+
+.exito{
+    background-color:#f8d7da; 
+    color: #721c24; 
+    padding: 10px; 
+    margin: 20px 0; 
+    border: 1px solid #f5c6cb; 
+    border-radius: 5px;
+    font-family: "Nunito", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-size: 15px;
+}
+
+.perfil h3, .eliminar_p h3{
+    font-family: "Quicksand", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 900;
+    font-style: normal;
+    font-size: 30px;
+    text-align: left;
+    color: #7EBFB3;
+    margin-top: 40px;
+}
+
+.perfil p{
+    font-family: "Nunito", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: normal;
+    font-size: 20px;
+    color: #4d4d5c;
+}
+
+.perfil strong{
+    font-family: "Nunito", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 800;
+    font-style: normal;
+    font-size: 20px;
+    color: #4d4d5c;
+}
+
+summary{
+    font-family: "Quicksand", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 900;
+    font-style: normal;
+    font-size: 30px;
+    text-align: left;
+    color: #7EBFB3;
+    margin-top: 40px;
+}
+
+.fail{
+    background-color: #f8d7da; 
+    color: #721c24; 
+    padding: 15px; 
+    margin-bottom: 20px; 
+    border: 1px solid #f5c6cb; 
+    border-radius: 5px;
+}
+
+.cambiar_con{
+    background-color: white; 
+    border: 1px solid #ccc; 
+    border-radius: 10px; 
+    padding: 30px; 
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1); 
+    margin-top: 20px;
+}
+
+.cambiar_con form{
+    display: flex; 
+    flex-direction: column; 
+    gap: 20px;
+}
+
+form label{
+    font-family: "Nunito", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: normal;
+    display:block;
+    margin-bottom: 3px;
+    color: #4d4d5c;
+    font-size: 20px;
+}
+
+#actual, #nueva{
+    padding: 10px; 
+    border-radius: 5px; 
+    border: 1px solid #ccc;
+}
+
+#button{
+    font-family: "Nunito", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-size: 15px;
+    padding: 10px; 
+    background-color: #7EBFB3; 
+    color: white; 
+    border: none; 
+    border-radius: 5px;
+}
+
+#button:hover{
+    background-color: #1F67A6; 
+    color: white;
+}
+
+.cerrar_s{
+    margin-top: 40px;
+}
+
+.cerrar_s a{
+    font-family: "Quicksand", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 900;
+    font-style: normal;
+    font-size: 30px;
+    text-align: left;
+    color: red;
+    text-decoration: none;
+}

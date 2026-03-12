@@ -1,0 +1,318 @@
+#contacto-banner{
+    padding: 50px;
+    background-image:url(../img/contacto-banner.jpg);
+    min-height: 300px; /* Minimum height */
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+}
+
+#contacto-banner::before{
+    content: '';
+    background:rgba(31, 103, 166, 0.75);
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+}
+
+#contacto-banner h3 {
+    font-family: "Quicksand", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 700;
+    font-style: normal;
+    font-size: 40px;
+    color: white;
+    margin-bottom: 10px;
+    position:relative;
+    display:block;
+    margin-top: 90px;
+}
+
+#contacto-banner h2 {
+    font-family: "Nunito", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+    position: relative;
+    color: white;
+}
+
+#contacto-pag{
+    padding: 50px 0px;
+}
+
+.contenedor-cont{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    padding: 10px;
+    text-align: left;
+    gap: 30px;
+}
+
+.cont {
+    margin-left: 30px;
+    margin-right: 60px;
+}
+
+.cont p{
+  text-decoration: none;
+}
+
+.cont a{
+  text-decoration: none;
+}
+
+.contacto-form {
+    margin-right: 100px;
+}
+
+.cont > div {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    box-sizing: border-box;
+    flex: 1 1 35%;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.contacto-form h6 {
+    font-family: "Quicksand", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 700;
+    font-style: normal;
+    font-size: 30px;
+    color: #1F67A6;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.cont h3 {
+    font-family: "Quicksand", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 700;
+    font-style: normal;
+    font-size: 30px;
+    color: #1F67A6;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.cont p{
+    font-family: "Nunito", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: normal;
+    font-size: 20px;
+    text-align: left;
+    color:rgb(86, 87, 87);
+    text-align: justify;
+    text-decoration: none;
+}
+
+.cont img{
+    width: 30px;
+    height: 30px;
+}
+
+.cont li p{
+    color: #1F67A6;
+}
+
+#contacto-pag ul {
+    list-style: none;
+    padding: 0;
+}
+
+#contacto-pag ul li {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+    color: #4d4d5c;
+    font-size: 16px;
+}
+
+.datos-form, .selec{
+    display:flex;
+}
+
+.datos-form div{
+    padding: 10px;
+    flex: 1;
+}
+
+#email_id::placeholder{
+    color: #1f67a689;
+}
+
+#email_id{
+    width: 100%;
+}
+
+#form_name::placeholder{
+    color: #1f67a689;
+}
+
+#form_name{
+    width: 100%;
+}
+
+#message::placeholder{
+    color: #1f67a689;
+}
+#message{
+    width: 100%;
+}
+
+#selec{
+    width: 80%; padding: 6px 8px;
+}
+
+form label{
+    font-family: "Nunito", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 800;
+    font-style: normal;
+    display:block;
+    margin-bottom: 10px;
+    color: #4d4d5c;
+    font-size: 20px;
+}
+
+form input, form textarea, form select{
+    background: rgb(255, 255, 255);
+    border-radius: 5px;
+    border: 2px solid #7EBFB3;
+    padding: 10px 5px;
+    outline: 0;
+    color: #4d4d5c;
+}
+
+form input:focus, form textarea:focus, form select:focus{
+    border-color: #1F67A6;
+}
+
+form input::placeholder, form textarea::placeholder{
+    font-family: "Nunito", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-style: normal;
+    color: #fcfcfc;
+}
+
+form select{
+    font-family: "Nunito", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-style: normal;
+    color: #1F67A6;
+    width: 100%;
+}
+
+.mensaje{
+    display:flex;
+    flex-direction: column;
+    padding: 10px;
+}
+
+input[type="submit"] {
+    font-family: "Nunito", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-style: normal;
+    text-decoration: none;
+    background-color: #1F67A6;
+    color: white;
+    padding: 10px 30px;
+    border: 3px solid #7EBFB3;
+    border-radius: 30px;
+    transition: all 0.4s;
+    vertical-align:bottom;
+}
+
+input[type="submit"]:hover {
+    background: white;
+    color: #1F67A6;
+}
+
+/* Media Query para pantallas hasta 1024px (tablets grandes, laptops pequeños) */
+@media (max-width: 1024px) {
+  .contenedor-cont {
+    grid-template-columns: 1fr; /* Una columna en lugar de dos */
+    padding: 10px 20px;
+    gap: 20px;
+  }
+
+  .cont {
+    margin-left: 0;
+    margin-right: 0;
+  }
+
+  .contacto-form {
+    margin-right: 0;
+  }
+
+  #contacto-banner {
+    padding: 30px 20px;
+  }
+
+  #contacto-banner h3 {
+    font-size: 40px;
+  }
+
+  #contacto-pag {
+    padding: 30px 10px;
+  }
+}
+
+/* Media Query para pantallas pequeñas, móviles (hasta 600px) */
+@media (max-width: 600px) {
+  #contacto-banner {
+    padding: 20px 15px;
+    min-height: 80px;
+  }
+
+  #contacto-banner h3 {
+    font-size: 28px;
+    text-align: center;
+  }
+
+  .contenedor-cont {
+    grid-template-columns: 1fr;
+    padding: 10px 15px;
+    gap: 15px;
+  }
+
+  .cont, .contacto-form {
+    margin: 0;
+  }
+
+  .cont h3, .contacto-form h6 {
+    font-size: 24px;
+  }
+
+  .cont p {
+    font-size: 16px;
+  }
+
+  form label {
+    font-size: 16px;
+  }
+
+  form input, form textarea, form select {
+    font-size: 16px;
+    padding: 8px 10px;
+  }
+
+  input[type="submit"] {
+    padding: 10px 20px;
+    font-size: 16px;
+    border-width: 2px;
+  }
+
+  #selec {
+    width: 100%;
+  }
+}

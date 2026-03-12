@@ -1,0 +1,104 @@
+.contenido-principal{
+    padding: 30px 20px; 
+    max-width: 500px; 
+    margin: auto;
+}
+
+.cont1{
+    text-align: center; 
+    margin-bottom: 20px;
+}
+
+.cont1 img{
+    max-width: 250px; 
+    height: auto;
+}
+
+.cont1 h2{
+    font-family: "Quicksand", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 900;
+    font-style: normal;
+    font-size: 30px;
+    text-align: center;
+    color: #1F67A6;
+}
+
+.fail{
+    background-color:#f8d7da; 
+    color: #721c24; 
+    padding: 10px; 
+    margin: 20px 0; 
+    border: 1px solid #f5c6cb; 
+    border-radius: 5px;
+    font-family: "Nunito", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-size: 15px;
+}
+
+.formulario_login, .formulario_registro{
+    background-color: white;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    padding: 30px;
+    margin-top: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+form{
+    display: flex; 
+    flex-direction: column; 
+    gap: 20px;
+}
+
+#correo, #contraseña, #nombre, #apellido, #selec, #num_identidad, #tel, #num_tarjeta, #direccion, #ciudad, #pais{
+    padding: 10px; 
+    border-radius: 5px; 
+    border: 1px solid #ccc;
+}
+
+#button{
+    font-family: "Nunito", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-size: 15px;
+    padding: 10px; 
+    background-color: #7EBFB3; 
+    color: white; 
+    border: none; 
+    border-radius: 5px;
+}
+
+#button:hover{
+    background-color: #1F67A6; 
+    color: white;
+}
+
+form label{
+    font-family: "Nunito", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: normal;
+    display:block;
+    margin-bottom: 3px;
+    color: #4d4d5c;
+    font-size: 20px;
+}
+
+form input::placeholder{
+    font-family: "Nunito", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-style: normal;
+    color: #4d4d5c69;
+}
+
+#olvido_con{
+    text-align: center; 
+    margin-top: 10px;
+}
+
+#olvido_con a{
+    color: #7EBFB3;
+}
